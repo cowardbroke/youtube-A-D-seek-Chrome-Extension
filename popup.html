@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      width: 180px;
+      padding: 12px;
+      margin: 0;
+      background: #181818;
+      color: #ffffff;
+    }
+    h3 {
+      margin: 0 0 10px 0;
+      font-size: 14px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .status {
+      font-size: 11px;
+      color: #4caf50;
+      height: 14px;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Seek Interval (A / D)</h3>
+  <label>
+    <input type="radio" name="seek" value="5" checked> 5 Seconds
+  </label>
+  <label>
+    <input type="radio" name="seek" value="10"> 10 Seconds
+  </label>
+  <div class="status" id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

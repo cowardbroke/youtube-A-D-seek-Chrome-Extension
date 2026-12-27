@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube A/D Seek",
+  "version": "1.0",
+  "description": "Seek the YouTube video with A (back) and D (forward). Shift = 10s, otherwise 5s.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
